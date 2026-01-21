@@ -1,0 +1,23 @@
+{
+  "simulation_config": "C:\\Users\\24924\\Desktop\\Veh_Road_Cloud_experiment\\traffic_edge_cloud_platform\\simulation\\simulation_config.sumocfg",
+  "start_time": "2025-12-30T16:47:53.762783",
+  "duration": 300.0,
+  "total_steps": 300,
+  "statistics": {
+    "total_vehicles": 30865,
+    "avg_speed": 2.682599958002388,
+    "total_waiting_time": 427673.0,
+    "total_co2_emission": 57524832.24937134,
+    "total_fuel_consumption": 18648953.579995133,
+    "simulation_duration": 300.0
+  },
+  "config": {
+    "sumo_config_path": "C:\\Users\\24924\\Desktop\\Veh_Road_Cloud_experiment\\traffic_edge_cloud_platform\\simulation\\simulation_config.sumocfg",
+    "simulation_duration": 300,
+    "step_length": 1.0,
+    "gui_mode": true,
+    "output_dir": "output/simulation_test",
+    "verbose": false,
+    "save_detailed_data": true
+  }
+}

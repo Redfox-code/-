@@ -1,0 +1,73 @@
+traffic_edge_cloud_platform/
+├── README.md                          # 项目说明文档
+├── requirements.txt                   # Python依赖包
+├── config/                            # 配置文件目录
+│   ├── mqtt_config.yaml              # MQTT通信配置
+│   ├── api_config.yaml               # REST API配置
+│   ├── database_config.yaml          # 数据库配置
+│   └── simulation_config.yaml        # 仿真参数配置
+├── src/                               # 源代码目录
+│   ├── __init__.py
+│   ├── main.py                       # 主程序入口
+│   ├── core/                         # 核心仿真模块
+│   │   ├── __init__.py
+│   │   ├── simulation_controller.py  # 仿真控制器
+│   │   ├── traffic_monitor.py        # 交通数据监控
+│   │   ├── vehicle_generator.py      # 车辆生成器
+│   │   └── signal_manager.py         # 信号灯管理器
+│   ├── edge/                         # 边缘计算模块
+│   │   ├── __init__.py
+│   │   ├── data_aggregator.py        # 数据聚合器
+│   │   ├── data_processor.py         # 数据处理
+│   │   └── edge_controller.py        # 边缘控制器
+│   ├── cloud/                        # 云端服务模块
+│   │   ├── __init__.py
+│   │   ├── api/                      # REST API服务
+│   │   │   ├── __init__.py
+│   │   │   ├── main.py               # API主程序
+│   │   │   ├── routes.py             # API路由
+│   │   │   ├── controllers.py        # API控制器
+│   │   │   └── models.py             # API数据模型
+│   │   ├── database/                 # 数据库模块
+│   │   │   ├── __init__.py
+│   │   │   ├── models.py             # 数据库模型
+│   │   │   ├── repository.py         # 数据访问层
+│   │   │   └── migrations/           # 数据库迁移
+│   │   ├── services/                 # 云端服务
+│   │   │   ├── __init__.py
+│   │   │   ├── realtime_service.py   # 实时数据处理服务
+│   │   │   ├── historical_service.py # 历史数据处理服务
+│   │   │   ├── analytics_service.py  # 数据分析服务
+│   │   │   └── task_scheduler.py     # 任务调度器
+│   │   └── message_queue/            # 消息队列
+│   │       ├── __init__.py
+│   │       ├── mqtt_client.py        # MQTT客户端
+│   │       ├── message_handler.py    # 消息处理器
+│   │       └── message_serializer.py # 消息序列化
+│   └── common/                       # 通用模块
+│       ├── __init__.py
+│       ├── config_loader.py          # 配置加载器
+│       ├── logger.py                 # 日志系统
+│       ├── utils.py                  # 通用工具函数
+│       ├── data_models.py            # 通用数据模型
+│       └── exceptions.py             # 异常定义
+├── scripts/                          # 脚本目录
+│   ├── setup_database.py             # 数据库初始化脚本
+│   ├── start_edge.py                 # 启动边缘服务
+│   ├── start_cloud.py                # 启动云端服务
+│   └── deploy.sh                     # 部署脚本
+├── tests/                            # 测试目录
+│   ├── __init__.py
+│   ├── test_edge.py
+│   ├── test_cloud.py
+│   ├── test_api.py
+│   └── test_integration.py
+├── docs/                             # 文档目录
+│   ├── api_docs.md                   # API文档
+│   ├── architecture.md               # 架构设计文档
+│   ├── data_protocol.md              # 数据协议文档
+│   └── deployment_guide.md           # 部署指南
+└── docker/                           # Docker配置
+    ├── Dockerfile.edge               # 边缘服务Dockerfile
+    ├── Dockerfile.cloud              # 云端服务Dockerfile
+    └── docker-compose.yml            # Docker Compose配置

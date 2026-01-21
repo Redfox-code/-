@@ -1,0 +1,52 @@
+# simulation_config.yaml 配置文件
+# 自动生成于 20251224_220544
+# SUMO仿真配置
+sumo_config_path: "simulation\\simulation_config.sumocfg"
+simulation_duration: 600  # 仿真时长（秒），0表示无限制
+step_length: 1.0  # 仿真步长（秒）
+gui_mode: true  # 是否启用GUI
+max_steps: 0  # 最大仿真步数，0表示无限制
+
+# 数据收集配置
+send_interval: 1.0  # 数据发送间隔（秒）
+send_mode: "both"  # 发送模式: none, database, udp, both
+
+# 数据库配置
+database:
+  enabled: true
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "123456zz"  # 请修改为您的数据库密码
+  database: "traffic_system"
+
+# UDP传输配置
+udp:
+  enabled: true
+  target_host: "127.0.0.1"
+  target_port: 9999
+
+# 输出配置
+output_dir: "output/simulation"
+save_detailed_data: true
+compress_output: false
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  filename: "logs/simulation.log"  # 设置为空则不保存到文件
+  max_size_mb: 10
+  backup_count: 5
+
+# 性能配置
+performance:
+  enable_monitoring: true
+  monitor_interval: 60  # 监控间隔（秒）
+  max_memory_mb: 1024  # 最大内存限制
+
+# 网络配置
+network:
+  timeout: 30  # 网络超时（秒）
+  retry_count: 3  # 重试次数
+  retry_delay: 1  # 重试延迟（秒）

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="crossing.net.xml"/>
+        <route-files value="traffic_routes.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+        <output>
+        <fcd-output value="output/output_fcd.xml"/>
+        <tripinfo-output value="output/output_tripinfo.xml"/>
+        <queue-output value="output/output_queue.xml"/>
+        <emission-output value="output/output_emission.xml"/>
+        <full-output value="output/output_full.xml"/>
+    </output>
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+        <log value="output/sumo_run.log"/>
+    </report>
+
+</configuration>
